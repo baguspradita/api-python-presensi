@@ -81,8 +81,8 @@ def _crop_single_face(bgr: np.ndarray) -> np.ndarray:
 
     x, y, w, h = faces[0]
 
-    if w < MIN_FACE_SIZE or h < MIN_FACE_SIZE:
-        raise ValueError("Face too small / too far from camera")
+    # if w < MIN_FACE_SIZE or h < MIN_FACE_SIZE:
+    #     raise ValueError("Face too small / too far from camera")
 
     H, W = bgr.shape[:2]
     mx = int(w * FACE_MARGIN)
